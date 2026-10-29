@@ -17,7 +17,7 @@ $ status --user chenul-thenuwara
 - Name: Chenul Dulmika Thenuwara
 - Degree: BSc (Hons) in Software Engineering — First Class Honours
 - Institution: NSBM Green University (Affiliated with University of Plymouth, UK)
-- Current Position: Information Technology Intern @ Anunine Holdings
+- Current Position: Associate Software Engineer @ Anunine Holdings (Promoted from Information Technology Intern)
 - Previous Position: Full Stack Software Engineering Intern @ Algoarts
 - Location: Colombo, Sri Lanka
 
